@@ -75,6 +75,13 @@ export default tseslint.config(
     },
   },
   {
+    // The rule cannot follow BabylonJS's mixin-based classes
+    files: ['src/scene/**/*.ts'],
+    rules: {
+      '@typescript-eslint/no-unsafe-class-instance-assignment': 'off',
+    },
+  },
+  {
     files: ['**/*.spec.ts', '**/*.test.ts'],
     rules: {
       '@typescript-eslint/no-non-null-assertion': 'off',
